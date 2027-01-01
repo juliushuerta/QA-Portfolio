@@ -254,6 +254,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .stats b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-0.03em}
 .stats span{color:var(--muted);font-size:16px}
 
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:56px;padding-top:32px;border-top:1px solid var(--line)}
+.creds h3{font-size:14px;font-family:var(--body);text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 16px}
+.creds ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.creds b{display:block;font-family:var(--display);font-weight:700;font-size:18px}
+.creds span{color:var(--muted);font-size:16px}
+
 /* ---------- Skills grid ---------- */
 .skills{background:var(--bg-2);border-block:1px solid var(--line)}
 .section-head{display:flex;flex-direction:column;gap:18px;margin-bottom:40px}
@@ -365,6 +371,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   .stats{grid-template-columns:1fr}
   .stats div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
   .stats div{padding:20px 0}
+  .creds{grid-template-columns:1fr;gap:28px}
   .section{padding:80px 0}
   .footer-grid{grid-template-columns:1fr}
   .footer-bottom{flex-direction:column}

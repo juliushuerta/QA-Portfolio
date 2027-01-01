@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Julius Huerta | Aspiring Web Developer</title>
-  <meta name="description" content="Julius David A. Huerta — aspiring web developer with 6+ years of QA engineering experience, building accessible, responsive websites with HTML, CSS, JavaScript and AI-assisted workflows.">
+  <title>Julius Huerta | QA Automation Engineer</title>
+  <meta name="description" content="Julius Huerta — QA Automation Engineer with 5+ years of experience testing web, mobile and API products with Playwright, Selenium and CI/CD. Open to relocating to Japan.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,13 +18,13 @@
     <div class="container header-inner">
       <a class="logo" href="#top" aria-label="Julius Huerta, home">
         <span class="logo-mark">JH</span>
-        <span class="logo-text">Julius Huerta<small>Web Developer in progress</small></span>
+        <span class="logo-text">Julius Huerta<small>QA Automation Engineer</small></span>
       </a>
 
       <nav class="nav" id="nav" aria-label="Primary">
-        <a href="#projects"><span>01</span>Projects</a>
+        <a href="#experience"><span>01</span>Experience</a>
         <a href="#skills"><span>02</span>Skills</a>
-        <a href="#experience"><span>03</span>Experience</a>
+        <a href="#projects"><span>03</span>Projects</a>
         <a href="#about"><span>04</span>About</a>
         <a href="#contact"><span>05</span>Contact</a>
       </nav>
@@ -42,11 +42,11 @@
     <section class="intro">
       <div class="container intro-grid">
         <div class="intro-copy">
-          <p class="status"><i></i>Open to junior web developer roles</p>
-          <h1>I build for the web &mdash; and I know how it <em>breaks.</em></h1>
-          <p class="lead">I'm Julius, an aspiring web developer with 6+ years of QA engineering behind me. After years of testing other people's websites and apps, I'm now building my own: semantic HTML, modern CSS and plain JavaScript. I use AI tools every day to build faster, and I bring a tester's habit of double-checking everything they produce.</p>
+          <p class="status"><i></i>Open to relocating to Japan</p>
+          <h1>I automate the tests that find <em>what breaks.</em></h1>
+          <p class="lead">I'm Julius, a QA Automation Engineer with 5+ years of experience testing web, mobile and API products. I build Playwright and Selenium suites and integrate them into CI/CD pipelines so teams get fast, reliable feedback on every release. BS in Computer Science. Open to relocating to Japan; visa sponsorship required.</p>
           <div class="intro-ctas">
-            <a class="btn btn-primary btn-lg" href="#projects">See my work &rarr;</a>
+            <a class="btn btn-primary btn-lg" href="#experience">See my experience &rarr;</a>
             <a class="btn btn-ghost btn-lg" href="https://github.com/juliushuerta" target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
@@ -54,15 +54,293 @@
         <figure class="code-card" aria-label="A short summary of Julius written as JavaScript">
           <div class="code-bar"><span></span><span></span><span></span><b>about-me.js</b></div>
 <pre><code><span class="k">const</span> <span class="v">julius</span> = {
-  <span class="p">role</span>: <span class="s">"Aspiring Web Developer"</span>,
-  <span class="p">background</span>: <span class="s">"6+ yrs QA Engineering"</span>,
-  <span class="p">stack</span>: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
-  <span class="p">learning</span>: [<span class="s">"React"</span>, <span class="s">"Node.js"</span>],
-  <span class="p">workflow</span>: <span class="s">"AI-assisted, human-verified"</span>,
-  <span class="p">superpower</span>: <span class="s">"finding bugs before users do"</span>,
+  <span class="p">role</span>: <span class="s">"QA Automation Engineer"</span>,
+  <span class="p">experience</span>: <span class="s">"5+ years"</span>,
+  <span class="p">automation</span>: [<span class="s">"Playwright"</span>, <span class="s">"Selenium"</span>, <span class="s">"Cucumber"</span>],
+  <span class="p">ci</span>: [<span class="s">"Jenkins"</span>, <span class="s">"GitHub"</span>],
+  <span class="p">languages</span>: [<span class="s">"Java"</span>, <span class="s">"Python"</span>, <span class="s">"JavaScript"</span>],
+  <span class="p">relocating</span>: <span class="s">"Japan"</span>,
   <span class="p">openToWork</span>: <span class="k">true</span>,
 };<span class="caret" aria-hidden="true"></span></code></pre>
         </figure>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE CAROUSEL ============ -->
+    <section class="experience" id="experience" aria-roledescription="carousel" aria-label="Professional experience">
+      <div class="container">
+        <div class="hero-top">
+          <div class="hero-intro">
+            <p class="section-label"><span>01</span>Experience</p>
+            <h2 class="display">Where I learned to <em>ship quality</em></h2>
+          </div>
+          <div class="hero-controls">
+            <span class="counter"><b id="slideNum">01</b> / <span id="slideTotal">07</span></span>
+            <button class="arrow" id="prev" aria-label="Previous role">&larr;</button>
+            <button class="arrow" id="next" aria-label="Next role">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="slides">
+          <article class="slide is-active" data-index="0">
+            <div class="slide-copy">
+              <p class="tag">Contract · Pasadena, CA</p>
+              <h3>QA<br><em>Engineer</em></h3>
+              <p class="company">RevDojo</p>
+              <p class="lead">Test automation and API quality for RevDojo's software platform.</p>
+              <ul class="checks">
+                <li>Build and maintain automated test suites for core workflows.</li>
+                <li>Validate REST APIs.</li>
+                <li>Integrate automated checks into the delivery pipeline.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">Current</span>
+              <span class="stat-label">Sep 2026 – Present</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="1">
+            <div class="slide-copy">
+              <p class="tag">Contract · Pittsburgh, PA</p>
+              <h3>Data<br><em>Aggregator</em></h3>
+              <p class="company">Shelfmark</p>
+              <p class="lead">Data collection and validation across multiple sources.</p>
+              <ul class="checks">
+                <li>Compiled data from multiple sources into consistent datasets.</li>
+                <li>Checked accuracy and completeness.</li>
+                <li>Documented inconsistencies for follow-up.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">12 mos</span>
+              <span class="stat-label">Jan 2026 – Dec 2026</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="2">
+            <div class="slide-copy">
+              <p class="tag">Contract · Remote</p>
+              <h3>QA Test<br><em>Analyst II</em></h3>
+              <p class="company">RELX (Reed Elsevier) Philippines</p>
+              <p class="lead">Automated end-to-end testing and data validation for data-intensive products.</p>
+              <ul class="checks">
+                <li>Built automated end-to-end tests and took part in test planning.</li>
+                <li>Developed ECL scripts to compare input and output data, find discrepancies and confirm business logic.</li>
+                <li>Validated datasets against business requirements and traced failures to their root cause.</li>
+                <li>Coordinated defect triage with developers, retested fixes, and reported coverage, defect trends and key risks.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">20 mos</span>
+              <span class="stat-label">Jul 2024 – Feb 2026</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="3">
+            <div class="slide-copy">
+              <p class="tag">Contract · Playwright · BDD</p>
+              <h3>QA Automation<br><em>Engineer</em></h3>
+              <p class="company">iRely Philippines Inc.</p>
+              <p class="lead">End-to-end automation with Playwright, TestComplete and Cucumber BDD.</p>
+              <ul class="checks">
+                <li>Developed and maintained Playwright and TestComplete end-to-end tests.</li>
+                <li>Wrote Cucumber feature files and test cases within a BDD framework.</li>
+                <li>Integrated test suites into Jenkins CI/CD for faster feedback.</li>
+                <li>Managed test cases and defects in Zephyr and Jira, and mentored teammates on automation.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">13 mos</span>
+              <span class="stat-label">Jun 2023 – Jun 2024</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="4">
+            <div class="slide-copy">
+              <p class="tag">Contract · Selenium · CI</p>
+              <h3>QA Automation<br><em>Engineer</em></h3>
+              <p class="company">GOETU Software Solutions Inc.</p>
+              <p class="lead">Selenium automation and CI quality gates.</p>
+              <ul class="checks">
+                <li>Developed and maintained Selenium test scripts in Java.</li>
+                <li>Built automation frameworks and test utilities in Java and Python.</li>
+                <li>Added automated suites to CI pipelines as pre-release quality gates and set up test reporting.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">7 mos</span>
+              <span class="stat-label">Jan 2023 – Jul 2023</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="5">
+            <div class="slide-copy">
+              <p class="tag">Part-time · Regression &amp; Smoke</p>
+              <h3>QA Automation<br><em>Engineer</em></h3>
+              <p class="company">DIZLOG</p>
+              <p class="lead">Regression and smoke automation to strengthen release stability.</p>
+              <ul class="checks">
+                <li>Built regression and smoke test scripts.</li>
+                <li>Ran cross-browser tests.</li>
+                <li>Reported reproducible defects.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">3 mos</span>
+              <span class="stat-label">Mar 2023 – May 2023</span>
+            </div>
+          </article>
+
+          <article class="slide" data-index="6">
+            <div class="slide-copy">
+              <p class="tag">Android · API · AWS</p>
+              <h3>Mobile QA<br><em>Engineer</em></h3>
+              <p class="company">EasyPos Solutions Inc.</p>
+              <p class="lead">Mobile and API testing across five Android apps, from test planning to Google Play releases.</p>
+              <ul class="checks">
+                <li>Wrote and maintained mobile test cases, test plans and a regression suite, and ran device-farm sessions.</li>
+                <li>Ran functional, usability, performance, stress and security tests; tested APIs in Postman.</li>
+                <li>Managed 5 Android apps using AWS for notifications and user pools; built Kotlin app bundles for Google Play.</li>
+                <li>Trained a new QA engineer and reported QA metrics, defect trends and root causes.</li>
+              </ul>
+            </div>
+            <div class="slide-stat">
+              <span class="stat-big">24 mos</span>
+              <span class="stat-label">Dec 2020 – Dec 2022</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Select a role">
+          <button role="tab" class="is-active" data-go="0"><span>01</span>RevDojo</button>
+          <button role="tab" data-go="1"><span>02</span>Shelfmark</button>
+          <button role="tab" data-go="2"><span>03</span>RELX</button>
+          <button role="tab" data-go="3"><span>04</span>iRely</button>
+          <button role="tab" data-go="4"><span>05</span>GOETU</button>
+          <button role="tab" data-go="5"><span>06</span>DIZLOG</button>
+          <button role="tab" data-go="6"><span>07</span>EasyPos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Playwright</span><i>✦</i><span>Selenium</span><i>✦</i><span>Cucumber BDD</span><i>✦</i><span>API Testing</span><i>✦</i><span>Jenkins CI/CD</span><i>✦</i><span>Mobile QA</span><i>✦</i><span>Java</span><i>✦</i><span>Python</span><i>✦</i><span>AI in Testing</span><i>✦</i>
+        <span>Playwright</span><i>✦</i><span>Selenium</span><i>✦</i><span>Cucumber BDD</span><i>✦</i><span>API Testing</span><i>✦</i><span>Jenkins CI/CD</span><i>✦</i><span>Mobile QA</span><i>✦</i><span>Java</span><i>✦</i><span>Python</span><i>✦</i><span>AI in Testing</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ SKILLS GRID ============ -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label"><span>02</span>Skills</p>
+          <h2 class="display">My <em>toolkit</em></h2>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filters" role="group" aria-label="Filter skills">
+            <button class="is-active" data-filter="all">All</button>
+            <button data-filter="automation">Automation</button>
+            <button data-filter="testing">Testing</button>
+            <button data-filter="tooling">CI/CD &amp; Tracking</button>
+            <button data-filter="code">Languages &amp; Cloud</button>
+            <button data-filter="ai">AI</button>
+          </div>
+          <p class="count" aria-live="polite">Showing <b id="skillCount">16</b> skills</p>
+        </div>
+
+        <div class="cards">
+          <article class="card" data-cat="automation">
+            <span class="card-num">01</span><span class="card-tag">Automation</span>
+            <h3>Playwright</h3>
+            <p>Cross-browser end-to-end suites for core product workflows.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">02</span><span class="card-tag">Automation</span>
+            <h3>Selenium WebDriver</h3>
+            <p>Test scripts, frameworks and utilities in Java and Python.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">03</span><span class="card-tag">Automation</span>
+            <h3>TestComplete</h3>
+            <p>End-to-end tests for desktop and web applications.</p>
+          </article>
+          <article class="card" data-cat="automation">
+            <span class="card-num">04</span><span class="card-tag">Automation</span>
+            <h3>Cucumber (BDD)</h3>
+            <p>Feature files and scenarios that connect tests to acceptance criteria.</p>
+          </article>
+          <article class="card" data-cat="testing">
+            <span class="card-num">05</span><span class="card-tag">Testing</span>
+            <h3>API Testing</h3>
+            <p>Validating REST APIs in Postman: requests, responses, status codes and data.</p>
+          </article>
+          <article class="card" data-cat="testing">
+            <span class="card-num">06</span><span class="card-tag">Testing</span>
+            <h3>Mobile Testing</h3>
+            <p>Android test plans, regression suites and device-farm sessions.</p>
+          </article>
+          <article class="card" data-cat="testing">
+            <span class="card-num">07</span><span class="card-tag">Testing</span>
+            <h3>Functional &amp; Regression</h3>
+            <p>Functional, regression, smoke and UAT coverage before every release.</p>
+          </article>
+          <article class="card" data-cat="testing">
+            <span class="card-num">08</span><span class="card-tag">Testing</span>
+            <h3>Performance</h3>
+            <p>Performance, stress and usability testing to find limits early.</p>
+          </article>
+          <article class="card" data-cat="tooling">
+            <span class="card-num">09</span><span class="card-tag">CI/CD</span>
+            <h3>Jenkins CI/CD</h3>
+            <p>Automated suites wired into pipelines as pre-release quality gates.</p>
+          </article>
+          <article class="card" data-cat="tooling">
+            <span class="card-num">10</span><span class="card-tag">Tracking</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control, branching and code review for test code.</p>
+          </article>
+          <article class="card" data-cat="tooling">
+            <span class="card-num">11</span><span class="card-tag">Tracking</span>
+            <h3>Jira &amp; Zephyr</h3>
+            <p>Test case management, defect tracking and QA reporting.</p>
+          </article>
+          <article class="card" data-cat="code">
+            <span class="card-num">12</span><span class="card-tag">Languages</span>
+            <h3>Java, Python &amp; JavaScript</h3>
+            <p>Plus Kotlin, ECL, HTML5 and CSS3 for apps, data checks and the web.</p>
+          </article>
+          <article class="card" data-cat="code">
+            <span class="card-num">13</span><span class="card-tag">Cloud</span>
+            <h3>AWS</h3>
+            <p>Cognito, SNS, IAM, CloudWatch and CodeCommit.</p>
+          </article>
+          <article class="card card-ai" data-cat="ai">
+            <span class="card-num">14</span><span class="card-tag">AI</span>
+            <h3>AI in Testing</h3>
+            <p>Generating test cases, edge-case scenarios and test data with AI, then validating them with real checks.</p>
+          </article>
+          <article class="card card-ai" data-cat="ai">
+            <span class="card-num">15</span><span class="card-tag">AI</span>
+            <h3>AI-Assisted Development</h3>
+            <p>Using AI assistants to plan, scaffold, refactor and debug, with every change reviewed before it ships.</p>
+          </article>
+          <article class="card card-ai" data-cat="ai">
+            <span class="card-num">16</span><span class="card-tag">AI</span>
+            <h3>Prompt Engineering</h3>
+            <p>Clear, structured prompts with enough context to get accurate output on the first pass.</p>
+          </article>
+        </div>
+
+        <div class="learning">
+          <p class="section-label">Currently learning</p>
+          <ul class="chips">
+            <li>TypeScript</li><li>Node.js</li><li>React</li><li>REST API design</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -70,7 +348,7 @@
     <section class="section projects" id="projects">
       <div class="container">
         <div class="section-head">
-          <p class="section-label"><span>01</span>Projects</p>
+          <p class="section-label"><span>03</span>Projects</p>
           <h2 class="display">Things I've <em>built</em></h2>
         </div>
 
@@ -86,17 +364,16 @@
           </div>
           <div class="project-copy">
             <p class="tag">Featured · Personal project</p>
-            <h3>This portfolio</h3>
-            <p>I built this site from scratch with no frameworks and no templates, just HTML, CSS and vanilla JavaScript. I tested it the way I'd test a client's product.</p>
+            <h3>Personal portfolio website</h3>
+            <p>A responsive, keyboard-accessible site built from scratch with HTML, CSS and vanilla JavaScript, with no frameworks or templates. I tested it the way I'd test a client's product.</p>
             <ul class="checks">
               <li>Accessible carousel with keyboard, tab and arrow navigation</li>
               <li>Filterable skills grid with a live result count</li>
               <li>Scroll-reveal animations using IntersectionObserver</li>
               <li>Fully responsive, with a mobile menu and reduced-motion support</li>
-              <li>Built with AI as a pair programmer, then reviewed and tested line by line</li>
             </ul>
             <ul class="chips" aria-label="Technologies used">
-              <li>HTML5</li><li>CSS Grid</li><li>Flexbox</li><li>JavaScript</li><li>A11y</li><li>AI-assisted</li>
+              <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Accessibility</li><li>Responsive</li>
             </ul>
             <div class="project-links">
               <a class="btn btn-primary" href="https://github.com/juliushuerta/Portfolio" target="_blank" rel="noopener">View code &rarr;</a>
@@ -105,279 +382,43 @@
         </article>
 
         <div class="project-next">
-          <p><b>Next build in progress.</b> More projects are on the way. Follow along on GitHub.</p>
+          <p><b>More on GitHub.</b> Automation samples and new builds are on the way.</p>
           <a class="btn btn-ghost" href="https://github.com/juliushuerta" target="_blank" rel="noopener">github.com/juliushuerta &rarr;</a>
         </div>
       </div>
     </section>
-
-    <!-- ============ SKILLS GRID ============ -->
-    <section class="section skills" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <p class="section-label"><span>02</span>Skills</p>
-          <h2 class="display">My <em>toolkit</em></h2>
-        </div>
-
-        <div class="filter-bar">
-          <div class="filters" role="group" aria-label="Filter skills">
-            <button class="is-active" data-filter="all">All</button>
-            <button data-filter="frontend">Front-end</button>
-            <button data-filter="tooling">Tooling</button>
-            <button data-filter="testing">Testing</button>
-            <button data-filter="ai">AI</button>
-          </div>
-          <p class="count" aria-live="polite">Showing <b id="skillCount">12</b> skills</p>
-        </div>
-
-        <div class="cards">
-          <article class="card" data-cat="frontend">
-            <span class="card-num">01</span><span class="card-tag">Front-end</span>
-            <h3>HTML5</h3>
-            <p>Semantic, accessible markup that's easy to read, easy to style and easy to test.</p>
-          </article>
-          <article class="card" data-cat="frontend">
-            <span class="card-num">02</span><span class="card-tag">Front-end</span>
-            <h3>CSS3</h3>
-            <p>Flexbox, Grid, custom properties and transitions for layouts that hold up at any size.</p>
-          </article>
-          <article class="card" data-cat="frontend">
-            <span class="card-num">03</span><span class="card-tag">Front-end</span>
-            <h3>JavaScript</h3>
-            <p>DOM manipulation, events and ES6+ features, without leaning on libraries.</p>
-          </article>
-          <article class="card" data-cat="frontend">
-            <span class="card-num">04</span><span class="card-tag">Front-end</span>
-            <h3>Responsive Design</h3>
-            <p>Mobile-first layouts tested across browsers and real devices.</p>
-          </article>
-          <article class="card" data-cat="frontend">
-            <span class="card-num">05</span><span class="card-tag">Front-end</span>
-            <h3>Accessibility</h3>
-            <p>ARIA, keyboard navigation, focus states and reduced-motion support.</p>
-          </article>
-          <article class="card" data-cat="tooling">
-            <span class="card-num">06</span><span class="card-tag">Tooling</span>
-            <h3>Git &amp; GitHub</h3>
-            <p>Version control, branching and clean commit history.</p>
-          </article>
-          <article class="card" data-cat="tooling">
-            <span class="card-num">07</span><span class="card-tag">Tooling</span>
-            <h3>CI/CD</h3>
-            <p>Hands-on Jenkins pipeline experience: builds, quality gates and automated runs.</p>
-          </article>
-          <article class="card" data-cat="testing">
-            <span class="card-num">08</span><span class="card-tag">Testing</span>
-            <h3>Playwright E2E</h3>
-            <p>End-to-end tests across browsers, so I can prove my own features work.</p>
-          </article>
-          <article class="card" data-cat="testing">
-            <span class="card-num">09</span><span class="card-tag">Testing</span>
-            <h3>API Testing</h3>
-            <p>Solid grasp of REST APIs: requests, responses, status codes and data contracts.</p>
-          </article>
-          <article class="card card-ai" data-cat="ai">
-            <span class="card-num">10</span><span class="card-tag">AI</span>
-            <h3>AI-Assisted Development</h3>
-            <p>Using AI coding assistants to plan, scaffold, refactor and debug, with every change reviewed before it ships.</p>
-          </article>
-          <article class="card card-ai" data-cat="ai">
-            <span class="card-num">11</span><span class="card-tag">AI</span>
-            <h3>AI in Testing</h3>
-            <p>Generating test cases, edge-case scenarios and test data with AI, then validating them with real checks.</p>
-          </article>
-          <article class="card card-ai" data-cat="ai">
-            <span class="card-num">12</span><span class="card-tag">AI</span>
-            <h3>Prompt Engineering</h3>
-            <p>Writing clear, structured prompts with enough context to get accurate, usable output on the first pass.</p>
-          </article>
-        </div>
-
-        <div class="learning">
-          <p class="section-label">Currently learning</p>
-          <ul class="chips">
-            <li>React</li><li>Node.js</li><li>TypeScript</li><li>REST API design</li><li>Integrating AI APIs into web apps</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE CAROUSEL ============ -->
-    <section class="experience" id="experience" aria-roledescription="carousel" aria-label="Professional experience">
-      <div class="container">
-        <div class="hero-top">
-          <div class="hero-intro">
-            <p class="section-label"><span>03</span>Experience</p>
-            <h2 class="display">Where I learned to <em>ship quality</em></h2>
-          </div>
-          <div class="hero-controls">
-            <span class="counter"><b id="slideNum">01</b> / <span id="slideTotal">07</span></span>
-            <button class="arrow" id="prev" aria-label="Previous role">&larr;</button>
-            <button class="arrow" id="next" aria-label="Next role">&rarr;</button>
-          </div>
-        </div>
-
-        <div class="slides">
-          <article class="slide is-active" data-index="0">
-            <div class="slide-copy">
-              <p class="tag">Test Automation · API Testing · Pasadena, CA</p>
-              <h3>Quality Assurance<br><em>Engineer</em></h3>
-              <p class="company">RevDojo</p>
-              <p class="lead">Driving test automation and API quality across RevDojo's software platform to enable fast, reliable releases.</p>
-              <ul class="checks">
-                <li>Design, build and maintain automated test suites for core product workflows.</li>
-                <li>Validate REST APIs for functionality, data integrity, error handling and contract compliance.</li>
-                <li>Integrate automated and API checks into the delivery pipeline to catch regressions early.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">Current</span>
-              <span class="stat-label">September 2026 – Present</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="1">
-            <div class="slide-copy">
-              <p class="tag">Data Operations · Pittsburgh, PA</p>
-              <h3>Data<br><em>Aggregator</em></h3>
-              <p class="company">Shelfmark</p>
-              <p class="lead">Aggregated, organized and validated data from multiple sources to deliver accurate, consistent and reliable datasets.</p>
-              <ul class="checks">
-                <li>Compiled and standardized data from diverse sources into structured formats.</li>
-                <li>Performed accuracy and completeness checks to maintain data integrity.</li>
-                <li>Resolved inconsistencies and documented findings for downstream teams.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">12 mos</span>
-              <span class="stat-label">January 2026 – December 2026</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="2">
-            <div class="slide-copy">
-              <p class="tag">Manual &amp; Automated Testing · Remote</p>
-              <h3>QA Test<br><em>Analyst II</em></h3>
-              <p class="company">RELX (Reed Elsevier) Philippines</p>
-              <p class="lead">Delivered manual and automated testing for data-intensive products, including ECL development and BWR data validation.</p>
-              <ul class="checks">
-                <li>Developed and maintained automated end-to-end tests for business-critical workflows.</li>
-                <li>Validated complex ECL and BWR datasets and performed root-cause analysis on discrepancies.</li>
-                <li>Coordinated defect triage with developers and verified fixes within CI builds.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">20 mos</span>
-              <span class="stat-label">July 2024 – February 2026</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="3">
-            <div class="slide-copy">
-              <p class="tag">Test Automation · BDD</p>
-              <h3>QA Automation<br><em>Engineer</em></h3>
-              <p class="company">iRely Philippines Inc.</p>
-              <p class="lead">Developed and maintained test automation frameworks using TestComplete, Playwright and Cucumber BDD.</p>
-              <ul class="checks">
-                <li>Engineered Playwright test suites and Cucumber feature files for regression coverage.</li>
-                <li>Integrated automated test execution into Jenkins and monitored suite health.</li>
-                <li>Mentored team members on automation best practices and test reliability.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">12 mos</span>
-              <span class="stat-label">June 2023 – June 2024</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="4">
-            <div class="slide-copy">
-              <p class="tag">Regression &amp; Smoke Testing</p>
-              <h3>QA Automation<br><em>Engineer</em></h3>
-              <p class="company">DIZLOG</p>
-              <p class="lead">Built automated regression and smoke test suites to strengthen release stability.</p>
-              <ul class="checks">
-                <li>Developed regression and smoke test scripts that improved release confidence.</li>
-                <li>Prepared test data and executed cross-browser compatibility testing.</li>
-                <li>Reported defects with clear, reproducible steps to accelerate resolution.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">3 mos</span>
-              <span class="stat-label">March 2023 – May 2023</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="5">
-            <div class="slide-copy">
-              <p class="tag">CI/CD Integration</p>
-              <h3>QA Automation<br><em>Engineer</em></h3>
-              <p class="company">GOETU Software Solutions</p>
-              <p class="lead">Automated test cases and integrated testing into CI/CD pipelines.</p>
-              <ul class="checks">
-                <li>Integrated automated test suites into CI pipelines as pre-release quality gates.</li>
-                <li>Established test reporting and a structured process for triaging flaky tests.</li>
-                <li>Contributed to acceptance criteria and BDD scenario definitions.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">7 mos</span>
-              <span class="stat-label">January 2023 – July 2023</span>
-            </div>
-          </article>
-
-          <article class="slide" data-index="6">
-            <div class="slide-copy">
-              <p class="tag">iOS · Android</p>
-              <h3>Mobile QA<br><em>Engineer</em></h3>
-              <p class="company">EasyPos Solutions Inc.</p>
-              <p class="lead">Performed mobile application testing, defect reporting and test execution across iOS and Android.</p>
-              <ul class="checks">
-                <li>Authored mobile test cases and conducted device-farm testing sessions.</li>
-                <li>Reported and verified platform-specific defects on iOS and Android.</li>
-                <li>Collaborated with product managers on release readiness and regression scope.</li>
-              </ul>
-            </div>
-            <div class="slide-stat">
-              <span class="stat-big">24 mos</span>
-              <span class="stat-label">December 2020 – December 2022</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="tabs" role="tablist" aria-label="Select a role">
-          <button role="tab" class="is-active" data-go="0"><span>01</span>RevDojo</button>
-          <button role="tab" data-go="1"><span>02</span>Shelfmark</button>
-          <button role="tab" data-go="2"><span>03</span>RELX</button>
-          <button role="tab" data-go="3"><span>04</span>iRely</button>
-          <button role="tab" data-go="4"><span>05</span>Dizlog</button>
-          <button role="tab" data-go="5"><span>06</span>GoEtu</button>
-          <button role="tab" data-go="6"><span>07</span>EasyPos</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ MARQUEE ============ -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Responsive Design</span><i>✦</i><span>Accessibility</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Playwright</span><i>✦</i><span>AI-Assisted Dev</span><i>✦</i><span>Clean Code</span><i>✦</i>
-        <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i><span>JavaScript</span><i>✦</i><span>Responsive Design</span><i>✦</i><span>Accessibility</span><i>✦</i><span>Git &amp; GitHub</span><i>✦</i><span>Playwright</span><i>✦</i><span>AI-Assisted Dev</span><i>✦</i><span>Clean Code</span><i>✦</i>
-      </div>
-    </div>
 
     <!-- ============ ABOUT ============ -->
     <section class="section about" id="about">
       <div class="container about-grid">
         <p class="section-label"><span>04</span>About</p>
         <div>
-          <h2 class="display">From testing software to <em>building it.</em></h2>
-          <p class="lead">For more than six years I've been the person who finds what's broken: in web apps, mobile apps, APIs and data pipelines. Along the way I got curious about the other side of the bug report. Now I'm turning that curiosity into a career in web development.</p>
-          <p class="lead">My QA background is my edge. I think about edge cases before I write a line of code, I care about accessibility and cross-browser behaviour, and I know what a smooth handoff to developers, testers and product managers looks like.</p>
-          <p class="lead">I also treat AI as part of my everyday toolkit. I use it to plan features, write and refactor code, generate test cases and debug faster. Because of my QA background, I never ship what it gives me without reviewing and testing it first.</p>
+          <h2 class="display">Quality built into <em>every release.</em></h2>
+          <p class="lead">For more than five years I've tested web apps, mobile apps, APIs and data pipelines, first by hand and then with automation. I've worked with Playwright, Selenium, TestComplete and Cucumber, and I connect suites to Jenkins so regressions are caught before release, not after.</p>
+          <p class="lead">I work closely with developers and product teams: triaging defects, retesting fixes and reporting coverage, defect trends and key risks so everyone knows where the product stands. I also use AI every day to generate test ideas and work faster, and I check everything it produces.</p>
+          <p class="lead">I'm based in the Philippines and open to relocating to Japan (visa sponsorship required).</p>
           <div class="stats">
-            <div><b>6+</b><span>Years shipping software in QA</span></div>
+            <div><b>5+</b><span>Years in QA and test automation</span></div>
             <div><b>7</b><span>Product teams worked with</span></div>
-            <div><b>AI + QA</b><span>AI-assisted, human-verified</span></div>
+            <div><b>5</b><span>Android apps managed</span></div>
+          </div>
+
+          <div class="creds">
+            <div>
+              <h3>Education</h3>
+              <ul>
+                <li><b>BS in Computer Science</b><span>Mondriaan Aura College, 2018–2020 · Best in Project Implementation (2020)</span></li>
+                <li><b>Associate in Computer Technology</b><span>Gordon College, 2015–2017</span></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Certifications</h3>
+              <ul>
+                <li><b>RELX, 2024</b><span>Automation Fundamentals; Agile Principles and Methodologies; Agile Project Planning; Agile Project Scheduling and Monitoring</span></li>
+                <li><b>freeCodeCamp, 2024</b><span>Responsive Web Design (about 300 hours)</span></li>
+                <li><b>Udemy, 2022</b><span>Python From Scratch &amp; Selenium WebDriver QA Automation (29 hours)</span></li>
+              </ul>
+            </div>
           </div>
         </div>
       </div>
@@ -386,7 +427,7 @@
     <!-- ============ CTA BANNER ============ -->
     <section class="container">
       <div class="banner">
-        <h2>Need a junior dev who <em>tests their own code?</em></h2>
+        <h2>Hiring a QA automation engineer <em>in Japan?</em></h2>
         <a class="btn btn-dark" href="mailto:juliushuerta21@gmail.com">Let's talk &rarr;</a>
       </div>
     </section>
@@ -395,9 +436,9 @@
     <section class="section closing" id="contact">
       <div class="container">
         <p class="section-label"><span>05</span>Contact</p>
-        <h2 class="mega">Let's<br>build.</h2>
+        <h2 class="mega">Let's<br>talk.</h2>
         <div class="closing-row">
-          <p class="lead">Open to junior web developer and front-end roles, freelance projects and collaborations.</p>
+          <p class="lead">Open to QA automation and QA engineering roles, especially in Japan. Visa sponsorship required.</p>
           <a class="btn btn-primary btn-lg" href="mailto:juliushuerta21@gmail.com">Email me &rarr;</a>
         </div>
       </div>
@@ -408,14 +449,14 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <a class="logo" href="#top"><span class="logo-mark">JH</span><span class="logo-text">Julius Huerta<small>Web Developer in progress</small></span></a>
-        <p class="muted">Aspiring web developer with a QA engineer's eye for detail.</p>
+        <a class="logo" href="#top"><span class="logo-mark">JH</span><span class="logo-text">Julius Huerta<small>QA Automation Engineer</small></span></a>
+        <p class="muted">Playwright, Selenium and CI/CD. Based in the Philippines, open to Japan.</p>
       </div>
       <div>
         <h4>Navigate</h4>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
       </div>

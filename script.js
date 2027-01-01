@@ -50,6 +50,7 @@
   const buttons = document.querySelectorAll('.filters button');
   const cards = document.querySelectorAll('.card');
   const countEl = document.getElementById('skillCount');
+  countEl.textContent = cards.length;
 
   buttons.forEach(btn => btn.addEventListener('click', () => {
     const f = btn.dataset.filter;
